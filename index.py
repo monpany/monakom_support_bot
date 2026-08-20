@@ -1,2 +1,0 @@
-name = "pany"
-print (name)
